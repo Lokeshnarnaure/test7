@@ -8,5 +8,9 @@ public class GoldAccount {
     public void rateOfInterest(){
         System.out.println("Null");
     }
+
+    public void serviceOf(){
+        System.out.println();
+    }
 }
 
